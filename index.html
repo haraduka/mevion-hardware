@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEVION: Low-Cost Open-Source Data Collection System for Powerful and High-Speed Dual-Arm Manipulation</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <link rel="canonical" href="https://haraduka.github.io/mevion-hardware">
+    <meta property="og:url" content="https://haraduka.github.io/mevion-hardware" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="MEVION: Low-Cost Open-Source Data Collection System for Powerful and High-Speed Dual-Arm Manipulation" />
+    <meta property="og:description" content="MEVION is a low-cost open-source tabletop dual-arm robot data collection system for powerful and high-speed manipulation." />
+    <meta property="og:image" content="https://haraduka.github.io/mevion-hardware/assets/img/mevion-1.png" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-8 offset-lg-2 col-md-12">
+
+          <div class="text-center">
+            <h1 class="mt-5"><b>MEVION:</b></h1>
+            <h2 class="mt-3"><b>Low-Cost Open-Source Data Collection System</b></h2>
+            <h2 class="mt-3"><b>for Powerful and High-Speed Dual-Arm Manipulation</b></h2>
+            <h4 class="mt-4 conf"><b>IEEE Robotics and Automation Practice (RA-P)</b></h4>
+            <ul class="list-inline mt-4 author-list">
+              <li class="list-inline-item author-item"><a class="author-link" href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a></li>
+              <li class="list-inline-item ml-4 author-item"><a class="author-link" href="https://www.yoshiki-obinata.com/" target="_blank">Yoshiki Obinata</a></li>
+              <li class="list-inline-item ml-4 author-item"><a class="author-link" href="https://hiroishida.github.io/" target="_blank">Hirokazu Ishida</a></li>
+              <li class="list-inline-item ml-4 author-item"><span class="author-plain">Jihoon Oh</span></li>
+              <li class="list-inline-item ml-4 author-item"><a class="author-link" href="https://tenrobo18.github.io/" target="_blank">Temma Suzuki</a></li>
+              <li class="list-inline-item ml-4 author-item"><a class="author-link" href="https://shin0805.github.io/" target="_blank">Shintaro Inoue</a></li>
+              <li class="list-inline-item ml-4 author-item"><a class="author-link" href="https://keitayoneda.github.io/" target="_blank">Keita Yoneda</a></li>
+              <li class="list-inline-item ml-4 author-item"><span class="author-plain">Ayumu Iwata</span></li>
+              <li class="list-inline-item ml-4 author-item"><span class="author-plain">Kei Okada</span></li>
+              <li class="mt-2">Department of Mechano-Informatics, The University of Tokyo</li>
+            </ul>
+            <ul class="list-inline mt-4">
+              <li class="list-inline-item">
+                <a href="assets/paper.pdf" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-link-45deg button-icon"></i> Paper PDF
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" target="_blank" class="btn btn-dark rounded-button disabled" aria-disabled="true">
+                  <i class="bi-link-45deg button-icon"></i> RA-P
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#" target="_blank" class="btn btn-dark rounded-button disabled" aria-disabled="true">
+                  <img class="button-icon" src="assets/css/arxiv-logomark-small@2x.png" alt="arXiv" style="width: 20px; height: 20px; margin-right: 5px;"> arXiv
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="https://youtu.be/huKRzo75_Ww" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-youtube button-icon"></i> YouTube
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="https://github.com/haraduka/mevion" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-github button-icon"></i> GitHub
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div align="center" class="row mt-4 mb-4">
+            <div class="col-lg-10 offset-lg-1">
+              <img src="assets/img/mevion-1.png" class="img-fluid" alt="MEVION robot overview image">
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Abstract</h4>
+            <p>
+              The global competition for developing robotic foundation models is intensifying, and dual-arm robot data collection systems have become important platforms for manipulation research.
+              ALOHA is a representative low-cost open-source system, but its limited force and speed make it difficult to handle heavy objects or perform fast manipulation.
+              To address this, we developed MEVION, a low-cost open-source dual-arm robot data collection system capable of generating greater force and speed.
+              All parts can be sourced through e-commerce, and by extensively utilizing sheet metal welding, its large body structure is constructed with a small number of components at low cost while simplifying assembly.
+              MEVION is equipped with four 6-DoF arms with parallel grippers.
+              Each arm weighs 7.0 kg and has a maximum torque of 60 Nm, and the entire system can be constructed for about USD 14,000.
+              The elbow joint adopts a closed-link mechanism similar to those used in quadruped robots, reducing distal mass and enabling higher force and speed output at the end-effector.
+              We demonstrate that MEVION enables data collection for object manipulation tasks not previously possible and supports imitation learning-based motion generation.
+            </p>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Design Overview</h4>
+            <p>
+              MEVION is primarily divided into arm and hand components.
+              Its essential metallic structural parts comprise 11 components for the arm and 6 for the hand, totaling 17 components.
+              When joint angle limiters and cover parts are included, the total number of metallic components is 21.
+              The arm has six degrees of freedom, and the hand adopts a slider-crank parallel gripper mechanism where a single motor drives two fingers.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/mevion-design-1.png" class="img-fluid" alt="Design overview of MEVION">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Metal Parts and Sheet Metal Welding</h4>
+            <p>
+              MEVION reduces part count through extensive use of sheet metal welding.
+              The Shoulder-Link and Lower2-Link of the arm, as well as the Hand-Slider-Base of the hand, integrate large and complex shapes into single units via sheet metal welding, while the remaining parts are manufactured through machining.
+              All metallic components are designed to be compatible with MISUMI's meviy online machining and fabrication service, enabling the ordering process to be completed through e-commerce.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevion-parts-1.png" class="img-fluid" alt="All metal components in MEVION">
+              </div>
+            </div>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevion-welding-1.png" class="img-fluid" alt="Sheet metal welding details of MEVION">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Performance Compared with Existing Systems</h4>
+            <p>
+              Compared with existing open-source leader-follower dual-arm data collection systems, MEVION is a tabletop system with all-metal arms and hands, 6+1 DoF per arm, 7.0 kg arm weight, 0.83 m arm length, 60 Nm maximum torque, 20.4 rad/s maximum speed, and about USD 3,500 cost per arm.
+              Compared with ALOHA, MEVION is about 1.6 times heavier while achieving approximately three times the maximum torque and seven times the maximum speed.
+              Its peak payload at maximum extension is 7.6 kg.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/compare.png" class="img-fluid" alt="Comparison between MEVION and existing leader-follower systems">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Software</h4>
+            <p>
+              MEVION is controlled through a unified Python script, enabling both MuJoCo-based simulation and real-world control to be executed with the same code.
+              It supports real-time visualization of the robot state in RViz via ROS and interactive rendering before sending control commands using Scikit-Robot.
+              MEVION operates on either 24 V or 48 V power, adopts CAN communication, and uses software-based gravity compensation rather than a dedicated mechanical gravity-compensation structure.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevion-software-1.png" class="img-fluid" alt="Software architecture of MEVION">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Experiments</h4>
+            <p>
+              We evaluated MEVION through teleoperation and imitation learning experiments.
+              Teleoperation tasks included bottle cap opening, object packing, frying pan operation, 3.6 kg dumbbell manipulation, and Daruma Otoshi.
+              Imitation learning tasks included towel manipulation and dumbbell packing using Action Chunking Transformer.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/teleop-exp-1.png" class="img-fluid" alt="Teleoperation experiments using MEVION">
+              </div>
+            </div>
+
+            <div class="row mt-3 mb-2">
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Bottle Cap Opening</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/bottle.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Object Packing</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/packing.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Frying Pan Operation</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/fryingpan.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Dumbbell Manipulation</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/dumbbell.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Daruma Otoshi</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/darumaotoshi.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Towel Data Collection</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/towel-collect.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Towel Inference</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/towel-inference.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Dumbbell Data Collection</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/dumbbell-collect.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="video-card">
+                  <h5>Dumbbell Inference</h5>
+                  <video class="img-fluid" controls preload="metadata" playsinline>
+                    <source src="assets/videos/dumbbell-inference.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4 id="bibtex">Bibtex</h4>
+            <pre>
+@article{kawaharazuka2026mevion,
+  title={{MEVION: Low-Cost Open-Source Data Collection System for Powerful and High-Speed Dual-Arm Manipulation}},
+  author={Kento Kawaharazuka and Yoshiki Obinata and Hirokazu Ishida and Jihoon Oh and Temma Suzuki and Shintaro Inoue and Keita Yoneda and Ayumu Iwata and Kei Okada},
+  journal={IEEE Robotics and Automation Practice},
+  year={2026},
+}
+            </pre>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1 mb-5">
+            <h4 id="contact">Contact</h4>
+            <p>
+              If you have any questions, please feel free to contact
+              <a href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a>
+              (kawaharazuka@jsk.imi.i.u-tokyo.ac.jp).
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
